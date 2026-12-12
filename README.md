@@ -22,5 +22,6 @@
 ...................@*@................
 ......................................
 ```
+www.ksergio.com
 
-¡Aquí solo hay recuerdos!
+¡Aquí solo hay juguetes!
